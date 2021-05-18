@@ -1,1 +1,1 @@
-Welcome to the SVL_db_nav wiki!
+Summary of uses for the app and what is included in the documentation
