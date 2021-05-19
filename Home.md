@@ -1,1 +1,1 @@
-Welcome to the SVL Navigator App.  This documentation will hopefully answer all of your questions about how to use the various components of the app.  Please use read through the sections in this wiki in order.  Good luck!
+Welcome to the SVL Navigator App.  This documentation will hopefully answer all of your questions about how to use the various components of the app.  Please read through the sections in this wiki in order.  Good luck!
